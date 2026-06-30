@@ -1,0 +1,8 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 2rem clamp(1rem, 5vw, 4rem) 5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}

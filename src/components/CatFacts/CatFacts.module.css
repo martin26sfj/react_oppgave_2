@@ -1,0 +1,38 @@
+.seksjon {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tittel {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  color: #f0ebe2;
+}
+
+.status {
+  color: #9a9589;
+  font-style: italic;
+}
+
+.feil {
+  color: #e07070;
+}
+
+.liste {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0;
+}
+
+.faktaKort {
+  background: #1e1c18;
+  border: 1px solid #2e2c27;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  color: #c8c2b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

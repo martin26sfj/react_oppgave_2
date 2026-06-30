@@ -1,0 +1,77 @@
+.seksjon {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tittel {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  color: #f0ebe2;
+}
+
+.liste {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.brukerKort {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1c18;
+  border: 1px solid #2e2c27;
+  border-radius: 10px;
+  padding: 0.75rem 1.25rem;
+}
+
+.navn {
+  color: #f0ebe2;
+  font-weight: 600;
+}
+
+.epost {
+  color: #9a9589;
+  font-size: 0.85rem;
+}
+
+.skjema {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.input {
+  flex: 1;
+  min-width: 180px;
+  background: #1e1c18;
+  border: 1px solid #2e2c27;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  color: #f0ebe2;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #d4935a;
+}
+
+.knapp {
+  background: #d4935a;
+  color: #13120f;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.knapp:hover {
+  background: #e0a870;
+}

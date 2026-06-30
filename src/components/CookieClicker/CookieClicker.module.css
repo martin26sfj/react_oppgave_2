@@ -1,0 +1,35 @@
+.seksjon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tittel {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  color: #f0ebe2;
+}
+
+.poeng {
+  font-size: 1.3rem;
+  color: #d4935a;
+  font-weight: 700;
+}
+
+.knapp {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.knapp:active {
+  transform: scale(0.92);
+}
+
+.bilde {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
